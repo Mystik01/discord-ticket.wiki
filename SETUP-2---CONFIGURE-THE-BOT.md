@@ -8,6 +8,6 @@ Now you can start teh bot and it should work, only issue being all the messages 
 To start the bot make you have node installed, download from [here](https://nodejs.org/en/), Node is a must have when it comes to javascript.
 Then open up your terminal, set the path to the folder and type ```node bot.js```. This will start the bot.
 
-# Next go to the STEP 3 page for customization.
+# [Next go to the STEP 3 page for customization.](https://github.com/Mystik01/discord-ticket/wiki/SETUP-3---Customizing-the-bot)
 
  
